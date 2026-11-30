@@ -73,15 +73,23 @@ async function ejecutar({ cliente, cfg: cfgUsuario, reloj, rutas, salida = conso
   async function calcularCandidatos(t) {
     await asegurarDatos(cfg.simbolos, t);
     const m = datos.mercado(cfg.simbolos, t);
-    const lista = [];
+    const lista = [], metricas = [];                             // metricas: [símbolo, salto de apertura en %, volumen relativo] de todas, para diagnosticar días sin candidatas
+    let sinSesion = 0;
     for (const s of m.simbolos) {
-      if (!m.sesionesDe(s).includes(hoyNY)) continue;
+      if (!m.sesionesDe(s).includes(hoyNY)) { sinSesion++; continue; }
       if (cfg.filtro === 'todos') { lista.push(s); continue; }
       const j = m.enJuego(s, hoyNY);
+      metricas.push([s, j ? +(j.gap * 100).toFixed(2) : null, j && j.rvol !== null ? +j.rvol.toFixed(2) : null]);
       if (j && j.rvol !== null && j.gap >= cfg.gapMin && j.rvol >= cfg.rvolMin) lista.push(s);
     }
     estado.fechaCandidatos = hoyNY; estado.candidatos = lista;
-    decir('CANDIDATAS', { fecha: hoyNY, acciones: lista, conDatos: m.simbolos.length });
+    const conMetrica = metricas.filter(x => x[1] !== null && x[2] !== null);
+    decir('CANDIDATAS', {
+      fecha: hoyNY, acciones: lista, conDatos: m.simbolos.length, sinSesionHoy: sinSesion, sinMetrica: metricas.length - conMetrica.length,
+      mayoresSaltos: [...conMetrica].sort((a, b) => b[1] - a[1]).slice(0, 6),
+      mayoresVolRel: [...conMetrica].sort((a, b) => b[2] - a[2]).slice(0, 6),
+      volRelMediano: conMetrica.length ? [...conMetrica].map(x => x[2]).sort((a, b) => a - b)[Math.floor(conMetrica.length / 2)] : null
+    });
   }
 
   let ultimosEventos = [];
