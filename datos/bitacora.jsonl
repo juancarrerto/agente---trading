@@ -272,3 +272,6 @@
 {"ts":"2026-12-02T20:15:37.663Z","tipo":"PASADA","slot":"2026-12-02T20:15:00.000Z","hora_NY":"15:15","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9875.172233}
 {"ts":"2026-12-02T20:30:04.527Z","tipo":"ORDENES_EJECUTADAS_HOY","n":0,"ordenes":[]}
 {"ts":"2026-12-02T20:30:04.930Z","tipo":"FIN","motivo":"sin_nada_que_vigilar","capitalDemo":"99880.13","minutos":255}
+{"ts":"2026-12-02T20:30:15.274Z","tipo":"INICIO","fecha":"2026-12-02","modo":"operar","ejecucion":"diario","capitalDemo":"99880.13","simbolos":48}
+{"ts":"2026-12-02T20:30:15.342Z","tipo":"ORDENES_EJECUTADAS_HOY","n":0,"ordenes":[]}
+{"ts":"2026-12-02T20:30:15.354Z","tipo":"FIN","motivo":"sin_nada_que_vigilar","capitalDemo":"99880.13","minutos":0}
