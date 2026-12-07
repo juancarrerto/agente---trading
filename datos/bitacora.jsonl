@@ -348,3 +348,13 @@
 {"ts":"2026-12-04T20:30:20.401Z","tipo":"PASADA","slot":"2026-12-04T20:30:00.000Z","hora_NY":"15:30","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9961.827933}
 {"ts":"2026-12-04T20:30:20.520Z","tipo":"ORDENES_EJECUTADAS_HOY","n":0,"ordenes":[]}
 {"ts":"2026-12-04T20:30:20.570Z","tipo":"FIN","motivo":"sin_nada_que_vigilar","capitalDemo":"99957.34","minutos":0}
+{"ts":"2026-12-07T14:09:52.534Z","tipo":"INICIO","fecha":"2026-12-07","modo":"operar","ejecucion":"diario","capitalDemo":"99957.34","simbolos":48}
+{"ts":"2026-12-07T14:45:58.392Z","tipo":"CANDIDATAS","fecha":"2026-12-07","acciones":[],"conDatos":48,"sinSesionHoy":0,"sinMetrica":0,"mayoresSaltos":[["CRM",2.59,0.82],["META",1.94,1.46],["GOOGL",1.78,1.22],["MSFT",1.52,0.79],["ADBE",1.17,1.23],["DIS",1.13,0.41]],"mayoresVolRel":[["TSLA",-9.65,4.29],["MARA",-1.38,3.18],["COST",1,1.82],["COIN",-0.64,1.76],["CSCO",-0.51,1.7],["NFLX",0.16,1.64]],"volRelMediano":0.82}
+{"ts":"2026-12-07T14:45:58.394Z","tipo":"PASADA","slot":"2026-12-07T14:45:00.000Z","hora_NY":"09:45","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9961.827933}
+{"ts":"2026-12-07T15:00:27.940Z","tipo":"PASADA","slot":"2026-12-07T15:00:00.000Z","hora_NY":"10:00","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9961.827933}
+{"ts":"2026-12-07T15:15:36.961Z","tipo":"PASADA","slot":"2026-12-07T15:15:00.000Z","hora_NY":"10:15","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9961.827933}
+{"ts":"2026-12-07T15:30:26.127Z","tipo":"PASADA","slot":"2026-12-07T15:30:00.000Z","hora_NY":"10:30","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9961.827933}
+{"ts":"2026-12-07T15:45:35.189Z","tipo":"PASADA","slot":"2026-12-07T15:45:00.000Z","hora_NY":"10:45","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9961.827933}
+{"ts":"2026-12-07T16:00:24.198Z","tipo":"PASADA","slot":"2026-12-07T16:00:00.000Z","hora_NY":"11:00","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9961.827933}
+{"ts":"2026-12-07T16:15:13.265Z","tipo":"ORDENES_EJECUTADAS_HOY","n":0,"ordenes":[]}
+{"ts":"2026-12-07T16:15:13.327Z","tipo":"FIN","motivo":"entre_ventanas","capitalDemo":"99957.34","minutos":125}
