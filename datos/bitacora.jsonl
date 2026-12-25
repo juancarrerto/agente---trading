@@ -1011,3 +1011,4 @@
 {"ts":"2026-12-24T21:59:35.569Z","tipo":"FIN","motivo":"cierre","capitalDemo":"100149.15","minutos":0}
 {"ts":"2026-12-25T19:04:27.541Z","tipo":"SIN_MERCADO","fecha":"2026-12-25"}
 {"ts":"2026-12-25T19:22:12.746Z","tipo":"SIN_MERCADO","fecha":"2026-12-25"}
+{"ts":"2026-12-25T21:38:46.773Z","tipo":"SIN_MERCADO","fecha":"2026-12-25"}
