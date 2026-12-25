@@ -1009,3 +1009,4 @@
 {"ts":"2026-12-24T21:59:33.890Z","tipo":"CIERRE_DE_SESION","motivo":"hora de cierre del agente: se cancelan órdenes y se cierran posiciones"}
 {"ts":"2026-12-24T21:59:35.539Z","tipo":"ORDENES_EJECUTADAS_HOY","n":0,"ordenes":[]}
 {"ts":"2026-12-24T21:59:35.569Z","tipo":"FIN","motivo":"cierre","capitalDemo":"100149.15","minutos":0}
+{"ts":"2026-12-25T19:04:27.541Z","tipo":"SIN_MERCADO","fecha":"2026-12-25"}
