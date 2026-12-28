@@ -1013,3 +1013,20 @@
 {"ts":"2026-12-25T19:22:12.746Z","tipo":"SIN_MERCADO","fecha":"2026-12-25"}
 {"ts":"2026-12-25T21:38:46.773Z","tipo":"SIN_MERCADO","fecha":"2026-12-25"}
 {"ts":"2026-12-25T21:57:23.440Z","tipo":"SIN_MERCADO","fecha":"2026-12-25"}
+{"ts":"2026-12-28T23:02:18.507Z","tipo":"INICIO","fecha":"2026-12-28","modo":"operar","ejecucion":"diario","capitalDemo":"100149.15","simbolos":48}
+{"ts":"2026-12-28T23:02:36.954Z","tipo":"CANDIDATAS","fecha":"2026-12-28","acciones":[],"conDatos":48,"sinSesionHoy":0,"sinMetrica":0,"mayoresSaltos":[["XOM",0.84,0.39],["CVX",0.64,0.38],["COST",0.35,0.51],["AAPL",0.32,0.8],["KO",0.22,0.5],["WMT",0.18,0.47]],"mayoresVolRel":[["NFLX",-0.79,1.31],["SNAP",-2.48,0.98],["NKE",-1.17,0.95],["ABBV",-0.04,0.9],["RIVN",-1.79,0.86],["UBER",-0.99,0.84]],"volRelMediano":0.44}
+{"ts":"2026-12-28T23:02:36.955Z","tipo":"PASADA","slot":"2026-12-28T18:15:00.000Z","hora_NY":"13:15","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:36.956Z","tipo":"PASADA","slot":"2026-12-28T18:30:00.000Z","hora_NY":"13:30","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:36.957Z","tipo":"PASADA","slot":"2026-12-28T18:45:00.000Z","hora_NY":"13:45","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:36.958Z","tipo":"PASADA","slot":"2026-12-28T19:00:00.000Z","hora_NY":"14:00","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:36.959Z","tipo":"PASADA","slot":"2026-12-28T19:15:00.000Z","hora_NY":"14:15","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:36.960Z","tipo":"PASADA","slot":"2026-12-28T19:30:00.000Z","hora_NY":"14:30","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:36.961Z","tipo":"PASADA","slot":"2026-12-28T19:45:00.000Z","hora_NY":"14:45","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:36.962Z","tipo":"PASADA","slot":"2026-12-28T20:00:00.000Z","hora_NY":"15:00","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:36.963Z","tipo":"PASADA","slot":"2026-12-28T20:15:00.000Z","hora_NY":"15:15","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:36.964Z","tipo":"PASADA","slot":"2026-12-28T20:30:00.000Z","hora_NY":"15:30","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:36.964Z","tipo":"PASADA","slot":"2026-12-28T20:45:00.000Z","hora_NY":"15:45","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:36.965Z","tipo":"PASADA","slot":"2026-12-28T21:00:00.000Z","hora_NY":"16:00","pares":0,"omitida":true,"veredictos":{},"ordenes":[],"eventosSombra":[],"errores":[],"capitalSombra":9973.381565}
+{"ts":"2026-12-28T23:02:37.102Z","tipo":"CIERRE_DE_SESION","motivo":"hora de cierre del agente: se cancelan órdenes y se cierran posiciones"}
+{"ts":"2026-12-28T23:02:38.803Z","tipo":"ORDENES_EJECUTADAS_HOY","n":0,"ordenes":[]}
+{"ts":"2026-12-28T23:02:38.847Z","tipo":"FIN","motivo":"cierre","capitalDemo":"100149.15","minutos":0}
