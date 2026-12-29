@@ -1034,3 +1034,7 @@
 {"ts":"2026-12-28T23:25:53.815Z","tipo":"CIERRE_DE_SESION","motivo":"hora de cierre del agente: se cancelan órdenes y se cierran posiciones"}
 {"ts":"2026-12-28T23:25:55.588Z","tipo":"ORDENES_EJECUTADAS_HOY","n":0,"ordenes":[]}
 {"ts":"2026-12-28T23:25:55.658Z","tipo":"FIN","motivo":"cierre","capitalDemo":"100149.15","minutos":0}
+{"ts":"2026-12-29T00:48:31.086Z","tipo":"INICIO","fecha":"2026-12-28","modo":"operar","ejecucion":"diario","capitalDemo":"100149.15","simbolos":48}
+{"ts":"2026-12-29T00:48:31.133Z","tipo":"CIERRE_DE_SESION","motivo":"hora de cierre del agente: se cancelan órdenes y se cierran posiciones"}
+{"ts":"2026-12-29T00:48:32.676Z","tipo":"ORDENES_EJECUTADAS_HOY","n":0,"ordenes":[]}
+{"ts":"2026-12-29T00:48:32.688Z","tipo":"FIN","motivo":"cierre","capitalDemo":"100149.15","minutos":0}
