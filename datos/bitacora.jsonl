@@ -1125,3 +1125,4 @@
 {"ts":"2026-12-31T22:40:14.013Z","tipo":"FIN","motivo":"cierre","capitalDemo":"100149.15","minutos":0}
 {"ts":"2027-01-01T20:33:02.388Z","tipo":"SIN_MERCADO","fecha":"2027-01-01"}
 {"ts":"2027-01-01T20:54:50.954Z","tipo":"SIN_MERCADO","fecha":"2027-01-01"}
+{"ts":"2027-01-01T22:28:23.526Z","tipo":"SIN_MERCADO","fecha":"2027-01-01"}
